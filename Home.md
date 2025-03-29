@@ -1,9 +1,5 @@
-Here's a comprehensive **GitHub Wiki** structure for your Food Management System repository, with detailed content for each section:
-
----
 
 # **Food Management System Wiki**  
-*(For GitHub Repository: [YourRepoName])*  
 
 ## **Table of Contents**  
 1. [Project Overview](#1-project-overview)  
