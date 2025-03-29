@@ -1,9 +1,7 @@
 
 # **Food Management System Documentation**  
 *"From Code to Cuisine: A Modular light-wieght Full-Stack Solution"*  
-**Team Name**: [Insert Team Name]  
-**Version**: 2.0 (Detailed Edition)  
-**Date**: [Insert Date]  
+  
 
 ---
 
