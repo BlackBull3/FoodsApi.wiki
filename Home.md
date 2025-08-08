@@ -22,7 +22,7 @@
 
 ## **1. Executive Summary**  
 A modular full-stack system designed to streamline restaurant operations, featuring:  
-- **Backend**: .NET Core 6 API with RBAC, JWT authentication, and PostgreSQL integration.  
+- **Backend**: .NET Core 6 API with RBAC, JWT authentication, and SQL Server DB integration with ef orm mapping.  
 - **Frontend**: Angular 15 app with role-specific UIs (Admin, Chef, Client).  
 - **Auxiliary Service**: Lightweight Express.js app for email handling (password resets, verification).  
 
